@@ -1,0 +1,10 @@
+{
+  "science_9": ["photosynthesis", "mitochondria", "diffusion", "osmosis", "Newton"],
+  "maths_10": ["trigonometry", "quadratic", "Pythagoras", "polynomial"],
+  "history_8": ["partition", "colonialism", "swadeshi", "Dandi March"],
+  "science_10": ["carbon", "oxygen", "reaction", "acid", "base"],
+  "maths_9": ["algebra", "equation", "geometry", "triangle", "area"],
+  "geography_9": ["monsoon", "plateau", "river", "climate", "latitude"],
+  "hindi_9": ["कविता", "व्याकरण", "निबंध", "साहित्य"],
+  "english_9": ["grammar", "comprehension", "essay", "poem", "story"]
+}

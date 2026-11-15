@@ -1,0 +1,12 @@
+# Backend (Terminal 1)
+cd backend
+python -m venv venv
+venv\Scripts\activate          (Windows)
+pip install -r requirements.txt
+copy .env.example .env         # then add your real keys
+uvicorn main:app --reload --port 8000
+
+# Frontend (Terminal 2)
+cd frontend
+npm install
+npm run dev

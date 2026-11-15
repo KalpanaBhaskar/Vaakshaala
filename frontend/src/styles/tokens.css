@@ -1,0 +1,64 @@
+/* tokens.css — VaakShaala design tokens (palette, type, spacing, radius) */
+/* Palette — deep indigo/ink, warm saffron, soft parchment — culturally resonant */
+:root {
+  /* Palette */
+  --ink:        #1A1033;
+  --ink2:       #2D2050;
+  --accent:     #F4A223;   /* saffron */
+  --accent2:    #E8891A;
+  --surface:    #F7F4EE;
+  --card:       #FFFFFF;
+  --muted:      #9B8FB0;
+  --success:    #3DAE6E;
+  --info:       #3B82F6;
+  --warn:       #F59E0B;
+
+  /* Type — Noto Sans covers all 10 Indian scripts (functional correctness) */
+  --font-body:  'Noto Sans', system-ui, sans-serif;
+  --font-mono:  'JetBrains Mono', monospace;
+
+  /* Scale */
+  --text-xs:  0.75rem;
+  --text-sm:  0.875rem;
+  --text-md:  1rem;
+  --text-lg:  1.25rem;
+  --text-xl:  1.75rem;
+
+  /* Spacing */
+  --sp-xs: 4px;
+  --sp-sm: 8px;
+  --sp-md: 16px;
+  --sp-lg: 24px;
+  --sp-xl: 40px;
+
+  /* Radius */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-full: 9999px;
+
+  /* State colors */
+  --state-idle:       #EDE9FF;
+  --state-listening:  #DCFCE7;
+  --state-thinking:   #FEF3C7;
+  --state-speaking:   #FCE7F3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-body);
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}

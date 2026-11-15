@@ -1,0 +1,8 @@
+# VaakShaala — backend Python dependencies
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+httpx==0.25.0
+python-dotenv==1.0.0
+gnani-vachana>=0.9.0
+groq==1.7.0
