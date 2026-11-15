@@ -17,13 +17,6 @@
 [![Gnani TTS](https://img.shields.io/badge/Gnani-Timbre%20v3.0-BE185D?style=flat-square)](https://docs.gnani.ai)
 [![License](https://img.shields.io/badge/License-MIT-3DAE6E?style=flat-square)](LICENSE)
 
-<br/>
-
-> 🏆 Built for the **[Great Indian AI Internship Challenge 2026](https://gnani.ai)** — Build Sovereign AI for India  
-> Target awards: **Main Character** · **Real Deal** · **Mixed Vibes** · **Jugaad Genius**
-
-<br/>
-
 [**Live Demo**](https://vaakshaala.vercel.app) · [**Architecture**](#architecture) · [**Quick Start**](#quick-start) · [**Gnani API Usage**](#gnani-api-usage)
 
 </div>
